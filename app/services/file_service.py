@@ -33,3 +33,10 @@ class FileService:
         db: Session
     ):
         return self.repository.get_all(db)
+
+    def get_file(
+        self,
+        db: Session,
+        file_id: int
+    ):
+        return self.repository.get_by_id(db, file_id)

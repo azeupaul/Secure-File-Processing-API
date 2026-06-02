@@ -25,3 +25,11 @@ class FileRepository:
     ):
 
         return db.query(File).all()
+
+    def get_by_id(
+        self,
+        db: Session,
+        id: int
+    ):
+
+        return db.query(File).filter(File.id == id).first()
