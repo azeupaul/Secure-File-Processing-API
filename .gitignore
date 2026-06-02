@@ -36,3 +36,5 @@ htmlcov/
 # OS generated files
 .DS_Store
 Thumbs.db
+# Storage for uploaded files (if not using a separate storage service)
+storage/

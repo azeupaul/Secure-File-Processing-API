@@ -74,6 +74,7 @@ secure-file-processing-api/
 │   ├── core/
 │   ├── db/
 │   ├── models/
+│   ├── repositories/
 │   ├── schemas/
 │   ├── services/
 │   └── workers/
