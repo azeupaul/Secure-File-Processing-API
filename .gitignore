@@ -1,0 +1,38 @@
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+dist/
+
+# Configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Databases (SQLite)
+*.db
+*.sqlite3
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
